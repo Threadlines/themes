@@ -2,6 +2,35 @@
   "format": "threadlines-showcase@1",
   "themes": [
     {
+      "id": "emberfin",
+      "name": "Emberfin",
+      "base": "dark",
+      "hasArt": true,
+      "colors": {
+        "background": "#091219",
+        "foreground": "#f4efda",
+        "accent": "#369aff"
+      },
+      "credits": {
+        "author": "Threadlines",
+        "license": "CC-BY-4.0"
+      },
+      "sharedBy": "badcuban",
+      "featured": false,
+      "addedAt": "2026-12-13",
+      "hash": "70d7a1ff60d6f47fd9251b62f14c36271188feef6039542122da7f66cd429a7b",
+      "file": {
+        "path": "themes/emberfin/theme.threadlines-theme",
+        "sha256": "e74044436ae04397b2dbb423815c762b9cd05a94610fa87bbc7315bec1a6c1d5",
+        "bytes": 246198
+      },
+      "thumbnail": {
+        "path": "themes/emberfin/thumbnail.png",
+        "sha256": "deba05964819adfe070913a95c5711fbb8ff19f3d07fc988dab63583ebc04ed2",
+        "bytes": 61671
+      }
+    },
+    {
       "id": "far-tide",
       "name": "Far Tide",
       "base": "dark",
