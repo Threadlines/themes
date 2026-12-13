@@ -2,6 +2,35 @@
   "format": "threadlines-showcase@1",
   "themes": [
     {
+      "id": "far-tide",
+      "name": "Far Tide",
+      "base": "dark",
+      "hasArt": true,
+      "colors": {
+        "background": "#080f1b",
+        "foreground": "#e6f1f8",
+        "accent": "#369aff"
+      },
+      "credits": {
+        "author": "Threadlines",
+        "license": "CC-BY-4.0"
+      },
+      "sharedBy": "badcuban",
+      "featured": false,
+      "addedAt": "2026-12-13",
+      "hash": "84cd20c10180ae51521abca76e4714199f907dd38991c0e67d1034c9eeaa40a3",
+      "file": {
+        "path": "themes/far-tide/theme.threadlines-theme",
+        "sha256": "1e82cc6915d2d899c26442b756200d2351b7c025a462c3144523a79cc0cc2df9",
+        "bytes": 1332489
+      },
+      "thumbnail": {
+        "path": "themes/far-tide/thumbnail.png",
+        "sha256": "1c231e1c6648f6cc29c83934203a765d7015a4a3ac6714396f73fbc1aba00a05",
+        "bytes": 69147
+      }
+    },
+    {
       "id": "nexus-minimal",
       "name": "Nexus Minimal",
       "base": "dark",
