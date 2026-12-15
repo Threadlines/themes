@@ -76,11 +76,11 @@
       "sharedBy": "badcuban",
       "featured": false,
       "addedAt": "2026-11-23",
-      "hash": "0fd2429c41d34ecb8f02b2dd212e5021760f8cdf6d8e13b1df25a408105eb9aa",
+      "hash": "3a74c8ada5c9356960a5788e75dd030f8eec04eb6b474a3796a8a8f53419693f",
       "file": {
         "path": "themes/nexus-minimal/theme.threadlines-theme",
-        "sha256": "cbcb29f0f379dc0b9495e2f0ca817aee7298a9dc21943100322a2d5985b3bd9a",
-        "bytes": 561851
+        "sha256": "1a6601b5a26c85c39e71a9f3e7b1d2b126e359e37b646f0698017933910f3663",
+        "bytes": 285868
       },
       "thumbnail": {
         "path": "themes/nexus-minimal/thumbnail.png",
@@ -105,11 +105,11 @@
       "sharedBy": "badcuban",
       "featured": false,
       "addedAt": "2026-11-23",
-      "hash": "9b2bf59cf39ba6ceb7eff25ec039dbecc62dd641d8026ea90c2e5ccb6f9edde8",
+      "hash": "da9edaa07929f203aba4b15d3a576fe4d636dc1b29203990b4e346935829f3f2",
       "file": {
         "path": "themes/obsidian-cube/theme.threadlines-theme",
-        "sha256": "33cbfd626472605f3ade138fa7eae62e0793b230463faaa0b13b4dde5065de5b",
-        "bytes": 228328
+        "sha256": "ebe6abf5123c220bfb47ed458aa3fac5714efdafd58519ed2c613b369844b825",
+        "bytes": 226586
       },
       "thumbnail": {
         "path": "themes/obsidian-cube/thumbnail.png",
